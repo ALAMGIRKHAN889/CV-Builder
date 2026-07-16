@@ -1,0 +1,66 @@
+// Each template maps to a reference image in /public/CV template
+export const TEMPLATES = [
+  {
+    id: 'classic',
+    name: 'Classic Blue',
+    tagline: 'Two-column corporate — safe for any office job.',
+    colors: ['#1D4ED8', '#FFFFFF', '#1B2440'],
+    image: '/CV template/cv 1.jpg',
+  },
+  {
+    id: 'elegant',
+    name: 'Elegant Serif',
+    tagline: 'Calm gray and teal with serif headings — creative but formal.',
+    colors: ['#2C7A73', '#EDEAE3', '#22252B'],
+    image: '/CV template/cv 2.jpg',
+  },
+  {
+    id: 'sticker',
+    name: 'Sticker Notes',
+    tagline: 'Grid paper, yellow tags and hand-drawn headings — playful and personal.',
+    colors: ['#F8DE3F', '#FFFFFF', '#111111'],
+    image: '/CV template/cv 3.jpg',
+  },
+  {
+    id: 'lime',
+    name: 'Lime Pop',
+    tagline: 'Cream cards with lime badges — energetic pick for UI/UX portfolios.',
+    colors: ['#C6D831', '#FAF6EE', '#1A1A1A'],
+    image: '/CV template/cv 4.jpg',
+  },
+  {
+    id: 'darkmini',
+    name: 'Dark Minimal',
+    tagline: 'Black card grid, quiet and modern — lets your work speak.',
+    colors: ['#0D0D0D', '#1C1C1E', '#FFFFFF'],
+    image: '/CV template/cv 5.jpg',
+  },
+  {
+    id: 'terminal',
+    name: 'Terminal',
+    tagline: 'Monospace, code-style layout — made for developers.',
+    colors: ['#232238', '#F0824F', '#5FD3C4'],
+    image: '/CV template/cv 6.jpg',
+  },
+  {
+    id: 'dark',
+    name: 'Midnight Glass',
+    tagline: 'Dark violet cards — bold pick for design and tech roles.',
+    colors: ['#221A33', '#B08CE8', '#E9557F'],
+    image: '/CV template/cv 7.jpg',
+  },
+  {
+    id: 'swiss',
+    name: 'Swiss Minimal',
+    tagline: 'White space, hairlines and confident type — timeless and formal.',
+    colors: ['#FFFFFF', '#111111', '#9CA3AF'],
+    image: '/CV template/cv 8.jpg',
+  },
+  {
+    id: 'warm',
+    name: 'Warm Executive',
+    tagline: 'Ivory and deep brown with serif headings — senior, polished feel.',
+    colors: ['#F5EFE6', '#6B4A2E', '#2B241D'],
+    image: '/CV template/cv 9.jpg',
+  },
+]
